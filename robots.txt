@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sysz.kio.run/sitemap.xml

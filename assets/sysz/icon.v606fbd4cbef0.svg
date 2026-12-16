@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="SysZ chip Z icon">
+ <rect width="512" height="512" rx="108" fill="#14263f"/>
+ <g fill="none" stroke="#55d8ed" stroke-width="20" stroke-linecap="round">
+  <path d="M160 76v42m96-42v42m96-42v42M160 394v42m96-42v42m96-42v42M76 160h42m-42 96h42m-42 96h42M394 160h42m-42 96h42m-42 96h42"/>
+  <rect x="118" y="118" width="276" height="276" rx="38"/>
+ </g>
+ <path d="M180 184h164v38L231 326h113v38H168v-38l113-104H180z" fill="#fff"/>
+ <circle cx="362" cy="150" r="12" fill="#55d8ed"/>
+</svg>

@@ -1,0 +1,28 @@
+# SysZ
+
+> A compact view of your processor, memory, graphics and devices. Check what is installed, watch current activity and keep a hardware report at hand.
+
+The download page lists the official Windows packages. Release notes describe changes by version.
+
+## Pages
+
+- [Home](https://sysz.kio.run/)
+- [Download](https://sysz.kio.run/download/)
+- [User guide](https://sysz.kio.run/guide/)
+- [Release notes 1.0.0](https://sysz.kio.run/releases/1.0.0/)
+- [Terms of use](https://sysz.kio.run/terms/)
+- [Privacy policy](https://sysz.kio.run/privacy/)
+- [Licenses](https://sysz.kio.run/licenses/)
+- [Trang chủ](https://sysz.kio.run/vi/)
+- [Tải xuống](https://sysz.kio.run/vi/download/)
+- [Hướng dẫn](https://sysz.kio.run/vi/guide/)
+- [Ghi chú phát hành 1.0.0](https://sysz.kio.run/vi/releases/1.0.0/)
+- [Điều khoản](https://sysz.kio.run/vi/terms/)
+- [Quyền riêng tư](https://sysz.kio.run/vi/privacy/)
+- [Giấy phép](https://sysz.kio.run/vi/licenses/)
+
+## Resources
+
+- [Site map](https://sysz.kio.run/sitemap.xml)
+- [SysZ page lookup](https://sysz.kio.run/skills/sysz-pages/SKILL.md)
+- [5KBS](https://www.5kbs.com/)
